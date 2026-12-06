@@ -1,46 +1,46 @@
 {
-  "acpl": 431.4155071402417,
+  "acpl": 432.023358188842,
   "acpl_by_phase": [
-    52.40298507462686,
-    337.7349310094408,
-    792.0299452922545
+    51.88826815642458,
+    335.38567345480527,
+    793.8257575757576
   ],
-  "aggressive_opponent_winrate": 49.764150943396224,
-  "avg_first_mistake_move": 11.055555555555555,
-  "avg_opponent_rating": 608.9223744292237,
-  "best": 531,
-  "blunder_in_winning_rate": 15.384615384615385,
-  "blunders": 584,
-  "brilliant": 321,
+  "aggressive_opponent_winrate": 50.0,
+  "avg_first_mistake_move": 11.180672268907562,
+  "avg_opponent_rating": 607.9504504504505,
+  "best": 540,
+  "blunder_in_winning_rate": 15.306615161757605,
+  "blunders": 596,
+  "brilliant": 324,
   "captures_by_piece": [
     [
       75,
-      299
+      308
     ],
     [
       81,
-      1271
+      1286
     ],
     [
       82,
-      728
+      753
     ],
     [
       66,
-      1102
+      1120
     ],
     [
       78,
-      1081
+      1109
     ],
     [
       80,
-      1354
+      1378
     ]
   ],
-  "castles_kingside": 414,
+  "castles_kingside": 420,
   "castles_queenside": 73,
-  "checks_given": 1975,
+  "checks_given": 2016,
   "day_of_week_stats": {
     "Fri": {
       "games": 47,
@@ -51,8 +51,8 @@
       "winrate": 52.63157894736842
     },
     "Sat": {
-      "games": 60,
-      "winrate": 45.0
+      "games": 66,
+      "winrate": 46.96969696969697
     },
     "Sun": {
       "games": 44,
@@ -71,13 +71,13 @@
       "winrate": 45.45454545454545
     }
   },
-  "draws": 10,
+  "draws": 11,
   "early_mates": 4,
-  "early_session_winrate": 51.724137931034484,
-  "endgame_percentage": 43.60730593607306,
-  "endgame_winrate": 45.54973821989529,
-  "gambit_winrate": 49.764150943396224,
-  "great": 464,
+  "early_session_winrate": 51.91489361702128,
+  "endgame_percentage": 44.369369369369366,
+  "endgame_winrate": 46.192893401015226,
+  "gambit_winrate": 50.0,
+  "great": 473,
   "hour_stats": {
     "10": {
       "games": 27,
@@ -104,12 +104,12 @@
       "winrate": 43.75
     },
     "16": {
-      "games": 40,
-      "winrate": 52.5
+      "games": 41,
+      "winrate": 51.21951219512195
     },
     "17": {
-      "games": 26,
-      "winrate": 34.61538461538461
+      "games": 27,
+      "winrate": 37.03703703703704
     },
     "18": {
       "games": 38,
@@ -124,12 +124,12 @@
       "winrate": 0.0
     },
     "20": {
-      "games": 11,
-      "winrate": 45.45454545454545
+      "games": 12,
+      "winrate": 50.0
     },
     "21": {
-      "games": 16,
-      "winrate": 43.75
+      "games": 19,
+      "winrate": 47.36842105263158
     },
     "22": {
       "games": 9,
@@ -305,15 +305,15 @@
     3.7881524814046497
   ],
   "loss_resign": 93,
-  "loss_timeout": 39,
-  "losses": 213,
+  "loss_timeout": 40,
+  "losses": 214,
   "mating_piece": {
     "B": 4,
     "P": 4,
-    "Q": 76,
+    "Q": 77,
     "R": 15
   },
-  "mistakes": 804,
+  "mistakes": 812,
   "openings": [
     {
       "count": 31,
@@ -321,9 +321,9 @@
       "winrate": 70.96774193548387
     },
     {
-      "count": 28,
+      "count": 30,
       "eco": "C50",
-      "winrate": 50.0
+      "winrate": 53.333333333333336
     },
     {
       "count": 27,
@@ -381,14 +381,14 @@
       "winrate": 33.333333333333336
     },
     {
-      "count": 11,
+      "count": 12,
       "eco": "B21",
-      "winrate": 27.272727272727273
+      "winrate": 25.0
     },
     {
-      "count": 10,
+      "count": 11,
       "eco": "A04",
-      "winrate": 60.0
+      "winrate": 63.63636363636363
     },
     {
       "count": 10,
@@ -427,6 +427,11 @@
     },
     {
       "count": 6,
+      "eco": "B12",
+      "winrate": 33.333333333333336
+    },
+    {
+      "count": 6,
       "eco": "C53",
       "winrate": 100.0
     },
@@ -439,11 +444,6 @@
       "count": 6,
       "eco": "A45",
       "winrate": 16.666666666666668
-    },
-    {
-      "count": 5,
-      "eco": "B12",
-      "winrate": 40.0
     },
     {
       "count": 5,
@@ -476,13 +476,13 @@
       "winrate": 25.0
     },
     {
-      "count": 3,
-      "eco": "C02",
-      "winrate": 33.333333333333336
+      "count": 4,
+      "eco": "B06",
+      "winrate": 50.0
     },
     {
       "count": 3,
-      "eco": "B06",
+      "eco": "C02",
       "winrate": 33.333333333333336
     },
     {
@@ -662,12 +662,12 @@
     }
   ],
   "piece_moves_percent": {
-    "B": 15.114243390043542,
-    "K": 12.973021501997575,
-    "N": 18.54378955873771,
-    "P": 26.780984872289807,
-    "Q": 14.795529020963325,
-    "R": 11.79243165596804
+    "B": 15.054853064281623,
+    "K": 12.975283077058641,
+    "N": 18.55311274617791,
+    "P": 26.752434242410892,
+    "Q": 14.684760100453804,
+    "R": 11.97955676961713
   },
   "promotion_to": [
     [
@@ -684,10 +684,10 @@
     ],
     [
       81,
-      40
+      41
     ]
   ],
-  "promotions": 46,
+  "promotions": 47,
   "rating_progress": [
     {
       "month": "2024-01",
@@ -759,12 +759,12 @@
     },
     {
       "month": "2026-12",
-      "rating": 447.25
+      "rating": 482.14285714285717
     }
   ],
-  "saved_draws": 8,
-  "tilt_games": 213,
-  "tilt_winrate": 47.88732394366197,
+  "saved_draws": 9,
+  "tilt_games": 214,
+  "tilt_winrate": 48.13084112149533,
   "top_rivals": [
     {
       "games": 13,
@@ -788,31 +788,6 @@
     },
     {
       "games": 2,
-      "opponent": "Mavya987",
-      "winrate": 50.0
-    },
-    {
-      "games": 2,
-      "opponent": "ForQingKnight",
-      "winrate": 0.0
-    },
-    {
-      "games": 2,
-      "opponent": "jollybunny1",
-      "winrate": 100.0
-    },
-    {
-      "games": 2,
-      "opponent": "Ombir_676",
-      "winrate": 100.0
-    },
-    {
-      "games": 2,
-      "opponent": "pahrurrasyipahrurrasyi",
-      "winrate": 50.0
-    },
-    {
-      "games": 2,
       "opponent": "Adolf_111",
       "winrate": 50.0
     },
@@ -823,7 +798,27 @@
     },
     {
       "games": 2,
+      "opponent": "pahrurrasyipahrurrasyi",
+      "winrate": 50.0
+    },
+    {
+      "games": 2,
+      "opponent": "Ombir_676",
+      "winrate": 100.0
+    },
+    {
+      "games": 2,
       "opponent": "Radu_Dragos",
+      "winrate": 0.0
+    },
+    {
+      "games": 2,
+      "opponent": "sppiderking",
+      "winrate": 50.0
+    },
+    {
+      "games": 2,
+      "opponent": "ForQingKnight",
       "winrate": 0.0
     },
     {
@@ -833,32 +828,42 @@
     },
     {
       "games": 2,
-      "opponent": "sppiderking",
+      "opponent": "jollybunny1",
+      "winrate": 100.0
+    },
+    {
+      "games": 2,
+      "opponent": "Mavya987",
       "winrate": 50.0
     },
     {
       "games": 1,
+      "opponent": "BAratexor",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Vshlu143",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "Terence240612",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "spideyboy25",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "ChioO_RioO",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
       "opponent": "Settiricial",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "Soharu77",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "juuchien",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "aletagel",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "BrainDream",
       "winrate": 0.0
     },
     {
@@ -868,58 +873,13 @@
     },
     {
       "games": 1,
-      "opponent": "ChioO_RioO",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "Terence240612",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "BAratexor",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "Shaheedhvk18",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "Vshlu143",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "spideyboy25",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "crazy-abc",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "Vadimtoropov",
+      "opponent": "itsme9789",
       "winrate": 0.0
     },
     {
       "games": 1,
       "opponent": "OZO198",
       "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "miquel3333",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "Christian_1921",
-      "winrate": 100.0
     },
     {
       "games": 1,
@@ -933,7 +893,7 @@
     },
     {
       "games": 1,
-      "opponent": "itsme9789",
+      "opponent": "sean07302",
       "winrate": 0.0
     },
     {
@@ -943,12 +903,47 @@
     },
     {
       "games": 1,
-      "opponent": "Jereisr",
+      "opponent": "Christian_1921",
       "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "Manoj_24",
+      "opponent": "miquel3333",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "Vadimtoropov",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "crazy-abc",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Shaheedhvk18",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "aletagel",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Soharu77",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Hrithik-R24680",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Akash-Seth",
       "winrate": 0.0
     },
     {
@@ -1008,12 +1003,12 @@
     },
     {
       "games": 1,
-      "opponent": "adityawarade",
+      "opponent": "Jereisr",
       "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "Akash-Seth",
+      "opponent": "BrainDream",
       "winrate": 0.0
     },
     {
@@ -1068,12 +1063,12 @@
     },
     {
       "games": 1,
-      "opponent": "KPIT_MAGNUS",
+      "opponent": "adityawarade",
       "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "amlanbengaltiger",
+      "opponent": "FREEFORALL777",
       "winrate": 100.0
     },
     {
@@ -1128,7 +1123,7 @@
     },
     {
       "games": 1,
-      "opponent": "Sandile002",
+      "opponent": "KPIT_MAGNUS",
       "winrate": 100.0
     },
     {
@@ -1138,7 +1133,7 @@
     },
     {
       "games": 1,
-      "opponent": "FREEFORALL777",
+      "opponent": "amlanbengaltiger",
       "winrate": 100.0
     },
     {
@@ -1188,12 +1183,17 @@
     },
     {
       "games": 1,
-      "opponent": "Billrothh",
+      "opponent": "Eugeneleeegg",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "Utsu08",
+      "opponent": "niguy24",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "timo_DRAGO2",
       "winrate": 0.0
     },
     {
@@ -1218,8 +1218,8 @@
     },
     {
       "games": 1,
-      "opponent": "Hrithik-R24680",
-      "winrate": 100.0
+      "opponent": "Manoj_24",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -1248,12 +1248,12 @@
     },
     {
       "games": 1,
-      "opponent": "sean07302",
+      "opponent": "Billrothh",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "timo_DRAGO2",
+      "opponent": "Utsu08",
       "winrate": 0.0
     },
     {
@@ -1308,12 +1308,12 @@
     },
     {
       "games": 1,
-      "opponent": "Alsanias",
-      "winrate": 0.0
+      "opponent": "Sandile002",
+      "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "spacecadetpear",
+      "opponent": "alessandrolemos",
       "winrate": 0.0
     },
     {
@@ -1373,12 +1373,12 @@
     },
     {
       "games": 1,
-      "opponent": "caycuoc",
+      "opponent": "Alsanias",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "alessandrolemos",
+      "opponent": "spacecadetpear",
       "winrate": 0.0
     },
     {
@@ -1435,6 +1435,11 @@
       "games": 1,
       "opponent": "irfans1967",
       "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "ItsDavid26",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -1503,7 +1508,7 @@
     },
     {
       "games": 1,
-      "opponent": "ItsDavid26",
+      "opponent": "Bambi_22",
       "winrate": 0.0
     },
     {
@@ -1563,13 +1568,13 @@
     },
     {
       "games": 1,
-      "opponent": "nawabistar",
+      "opponent": "caycuoc",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "18_18_ABDULLAH_18_18",
-      "winrate": 100.0
+      "opponent": "Demon98ms",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -1628,13 +1633,13 @@
     },
     {
       "games": 1,
-      "opponent": "pastafiglia",
-      "winrate": 100.0
+      "opponent": "nawabistar",
+      "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "Demon98ms",
-      "winrate": 0.0
+      "opponent": "18_18_ABDULLAH_18_18",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -1683,8 +1688,8 @@
     },
     {
       "games": 1,
-      "opponent": "juanil17",
-      "winrate": 100.0
+      "opponent": "ravansuoer",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -1693,13 +1698,13 @@
     },
     {
       "games": 1,
-      "opponent": "Abu_de",
-      "winrate": 100.0
+      "opponent": "iajoh",
+      "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "Bambi_22",
-      "winrate": 0.0
+      "opponent": "gojo_uchihahehe",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -1758,17 +1763,22 @@
     },
     {
       "games": 1,
-      "opponent": "iajoh",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "gojo_uchihahehe",
+      "opponent": "Abu_de",
       "winrate": 100.0
     },
     {
       "games": 1,
+      "opponent": "juuchien",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
       "opponent": "MaximusPrime9",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "sactho",
       "winrate": 100.0
     },
     {
@@ -1818,23 +1828,13 @@
     },
     {
       "games": 1,
-      "opponent": "Andonimgt",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "billdandylion",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "adalberto1110",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "Yoy74",
+      "opponent": "pastafiglia",
       "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "RVAR0",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -1883,8 +1883,8 @@
     },
     {
       "games": 1,
-      "opponent": "StreetGate",
-      "winrate": 100.0
+      "opponent": "Andonimgt",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -1898,8 +1898,8 @@
     },
     {
       "games": 1,
-      "opponent": "RVAR0",
-      "winrate": 0.0
+      "opponent": "Yoy74",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -1943,22 +1943,27 @@
     },
     {
       "games": 1,
-      "opponent": "Rie_gabz",
+      "opponent": "solani1982",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Kentzu234",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "aqbangi",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Felix-thegoat2026",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "Chalaros",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "jbarnes26",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "mr_bethoven",
+      "opponent": "TwizzMarco",
       "winrate": 100.0
     },
     {
@@ -2008,8 +2013,8 @@
     },
     {
       "games": 1,
-      "opponent": "solani1982",
-      "winrate": 100.0
+      "opponent": "Rie_gabz",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -2023,7 +2028,7 @@
     },
     {
       "games": 1,
-      "opponent": "TwizzMarco",
+      "opponent": "rkifi",
       "winrate": 100.0
     },
     {
@@ -2068,22 +2073,22 @@
     },
     {
       "games": 1,
+      "opponent": "StreetGate",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "billdandylion",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "adalberto1110",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
       "opponent": "kikold",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "porroporritoporreta",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "mufrat5",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "Smiling_Me",
       "winrate": 0.0
     },
     {
@@ -2133,8 +2138,23 @@
     },
     {
       "games": 1,
-      "opponent": "Maciu588",
+      "opponent": "MazenAhmed9",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "ndilucio",
       "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "daavwh",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Smiling_Me",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -2193,22 +2213,7 @@
     },
     {
       "games": 1,
-      "opponent": "KyleSing55",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "aqbangi",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "Felix-thegoat2026",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "rkifi",
+      "opponent": "Mahidhar_sai",
       "winrate": 100.0
     },
     {
@@ -2258,7 +2263,7 @@
     },
     {
       "games": 1,
-      "opponent": "S_Bezvytnyyy",
+      "opponent": "KyleSing55",
       "winrate": 0.0
     },
     {
@@ -2273,8 +2278,8 @@
     },
     {
       "games": 1,
-      "opponent": "Mahidhar_sai",
-      "winrate": 100.0
+      "opponent": "ynwkiff",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -2318,17 +2323,22 @@
     },
     {
       "games": 1,
-      "opponent": "inbejoor",
+      "opponent": "Maciu588",
       "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "Sersch7",
+      "opponent": "porroporritoporreta",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "local-magnus",
+      "opponent": "mufrat5",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "code31cx7",
       "winrate": 0.0
     },
     {
@@ -2383,8 +2393,8 @@
     },
     {
       "games": 1,
-      "opponent": "Martingarrix17",
-      "winrate": 0.0
+      "opponent": "inbejoor",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -2393,7 +2403,7 @@
     },
     {
       "games": 1,
-      "opponent": "code31cx7",
+      "opponent": "local-magnus",
       "winrate": 0.0
     },
     {
@@ -2443,17 +2453,22 @@
     },
     {
       "games": 1,
-      "opponent": "REN1O",
-      "winrate": 0.0
-    },
-    {
-      "games": 1,
-      "opponent": "niguy24",
+      "opponent": "tma_rtin",
       "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "BigDaddyJackHammer",
+      "opponent": "r2896",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "SamWakko",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "Dboyzzz",
       "winrate": 0.0
     },
     {
@@ -2473,7 +2488,7 @@
     },
     {
       "games": 1,
-      "opponent": "nadez04",
+      "opponent": "juanil17",
       "winrate": 100.0
     },
     {
@@ -2483,8 +2498,8 @@
     },
     {
       "games": 1,
-      "opponent": "ravansuoer",
-      "winrate": 0.0
+      "opponent": "nadez04",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -2508,8 +2523,8 @@
     },
     {
       "games": 1,
-      "opponent": "tma_rtin",
-      "winrate": 100.0
+      "opponent": "REN1O",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -2518,8 +2533,8 @@
     },
     {
       "games": 1,
-      "opponent": "Dboyzzz",
-      "winrate": 0.0
+      "opponent": "paxalo",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -2568,28 +2583,18 @@
     },
     {
       "games": 1,
-      "opponent": "justtoboast",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "NAVEEN016",
+      "opponent": "Martingarrix17",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "Stanners0912",
+      "opponent": "Sersch7",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "Sdragoss",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "snailismail",
-      "winrate": 100.0
+      "opponent": "KirunDjl",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -2633,7 +2638,7 @@
     },
     {
       "games": 1,
-      "opponent": "MagentaMV",
+      "opponent": "justtoboast",
       "winrate": 100.0
     },
     {
@@ -2653,8 +2658,8 @@
     },
     {
       "games": 1,
-      "opponent": "KirunDjl",
-      "winrate": 0.0
+      "opponent": "snailismail",
+      "winrate": 100.0
     },
     {
       "games": 1,
@@ -2693,22 +2698,27 @@
     },
     {
       "games": 1,
-      "opponent": "TusukGG",
+      "opponent": "S_Bezvytnyyy",
       "winrate": 0.0
     },
     {
       "games": 1,
-      "opponent": "r2896",
+      "opponent": "Chalaros",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "jbarnes26",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "mr_bethoven",
       "winrate": 100.0
     },
     {
       "games": 1,
-      "opponent": "SamWakko",
-      "winrate": 100.0
-    },
-    {
-      "games": 1,
-      "opponent": "paxalo",
+      "opponent": "Aizbaby",
       "winrate": 100.0
     },
     {
@@ -2753,7 +2763,7 @@
     },
     {
       "games": 1,
-      "opponent": "Eugeneleeegg",
+      "opponent": "TusukGG",
       "winrate": 0.0
     },
     {
@@ -2773,8 +2783,8 @@
     },
     {
       "games": 1,
-      "opponent": "Aizbaby",
-      "winrate": 100.0
+      "opponent": "BigDaddyJackHammer",
+      "winrate": 0.0
     },
     {
       "games": 1,
@@ -2810,12 +2820,32 @@
       "games": 1,
       "opponent": "nmaestre3",
       "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "MagentaMV",
+      "winrate": 100.0
+    },
+    {
+      "games": 1,
+      "opponent": "NAVEEN016",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "Stanners0912",
+      "winrate": 0.0
+    },
+    {
+      "games": 1,
+      "opponent": "Sdragoss",
+      "winrate": 100.0
     }
   ],
-  "total_games": 438,
+  "total_games": 444,
   "vs_stronger_winrate": 22.22222222222222,
   "vs_weaker_winrate": 79.06976744186046,
-  "win_black": 103,
-  "win_white": 112,
-  "wins": 215
+  "win_black": 104,
+  "win_white": 115,
+  "wins": 219
 }
